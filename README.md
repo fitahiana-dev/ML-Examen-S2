@@ -76,8 +76,8 @@ Voici la liste des fichiers et liens importants pour évaluer notre travail :
 
 **🔗 Liens Utiles :**
 
-* [**LIEN VERS LA VIDÉO DE PRÉSENTATION** (Google Drive / YouTube)](https://www.youtube.com/)  
-* [Lien vers d'autres ressources (Optionnel)](https://www.google.com/)
+* [LIEN VERS LA VIDEO DE PRESENTATION](https://drive.google.com/file/d/1EvVPjVRggqf0CjVXNj5ti4hJv6LCv5xR/view?usp=drive_link)
+
 
 ### **4\. Réponses aux Questions d'Analyse**
 
